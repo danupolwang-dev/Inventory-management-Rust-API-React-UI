@@ -1,0 +1,11 @@
+pub mod product;
+pub mod category;
+pub mod supplier;
+pub mod user;
+pub mod auth;
+pub mod stock_movement;
+pub mod purchase_order;
+pub mod dashboard;
+pub mod inventory;
+pub mod sales_report;
+pub mod audit_log;

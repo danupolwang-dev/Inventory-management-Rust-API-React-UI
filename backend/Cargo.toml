@@ -1,0 +1,28 @@
+[package]
+name = "backend"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+argon2 = "0.6.0"
+axum = "0.8.9"
+chrono = { version = "0.4.45", features = ["serde"] }
+dotenvy = "0.15.7"
+jsonwebtoken = { version = "12.0.0", features = ["rust_crypto"] }
+rust_decimal = { version = "1.43.0", features = ["serde"] }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0"
+sqlx = { version = "0.9.1", features = ["runtime-tokio", "tls-rustls-ring-webpki", "postgres", "macros", "rust_decimal", "chrono"] }
+tokio = { version = "1.54.1", features = ["full"] }
+validator = { version = "0.21.0", features = ["derive"] }
+tower = { version = "0.5", features = ["limit"] }
+tower-http = { version = "0.6", features = ["cors"] }
+
+[dev-dependencies]
+axum = "0.8.9"
+dotenvy = "0.15.7"
+http-body-util = "0.1"
+serde_json = "1.0"
+sqlx = { version = "0.9.1", features = ["runtime-tokio", "tls-rustls-ring-webpki", "postgres"] }
+tokio = { version = "1.54.1", features = ["full"] }
+tower = { version = "0.5", features = ["util"] }

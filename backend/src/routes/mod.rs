@@ -1,0 +1,10 @@
+pub mod product_routes;
+pub mod supplier_routes;
+pub mod category_routes;
+pub mod auth_routes;
+pub mod stock_routes;
+pub mod purchase_order_routes;
+pub mod dashboard_routes;
+pub mod inventory_routes;
+pub mod sales_routes;
+pub mod audit_routes;

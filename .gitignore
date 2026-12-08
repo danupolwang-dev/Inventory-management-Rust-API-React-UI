@@ -1,0 +1,32 @@
+# Rust
+backend/target/
+
+# Environment files (never commit secrets)
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+frontend/.env.*
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+yarn-error.log*
+
+# Editor / OS
+.DS_Store
+*.swp
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Test / build caches
+*.log
+coverage/
+.vitest/
+
+# Local editor/tool config (not part of the project)
+opencode.json
